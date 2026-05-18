@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Girl❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#fff0f5,#ffe4ec);
+    overflow-x:hidden;
+    text-align:center;
+}
+
+.page{
+    min-height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+    animation:fade 0.8s;
+}
+
+.active{
+    display:flex;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+    font-size:42px;
+    color:#ff3366;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:20px;
+    color:#444;
+    max-width:700px;
+    line-height:1.7;
+}
+h3{
+    color: #ff2e63;
+}
+button{
+    margin-top:25px;
+    padding:14px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d6d;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.no-btn{
+    background:#999;
+}
+
+.cute-img{
+    width:240px;
+    border-radius:25px;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.cry{
+    animation:shake 0.4s infinite;
+}
+
+@keyframes shake{
+    0%{transform:translateX(0);}
+    25%{transform:translateX(-5px);}
+    50%{transform:translateX(5px);}
+    75%{transform:translateX(-5px);}
+    100%{transform:translateX(0);}
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.gallery img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.big-text{
+    font-size:60px;
+    font-weight:bold;
+    color:#ff2e63;
+    margin-top:20px;
+}
+
+.small{
+    font-size:22px;
+    margin-top:15px;
+}
+
+@media(max-width:600px){
+    h1{font-size:30px;}
+    p{font-size:17px;}
+    .cute-img{width:200px;}
+    .gallery img{width:140px;height:140px;}
+    .big-text{font-size:42px;}
+    button{font-size:18px;padding:12px 25px;}
+}
+.hearts{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-1;
+    pointer-events:none;
+}
+.hearts span{
+    position:absolute;
+    bottom:-50px;
+    color:#ff4d6d;
+    font-size:20px;
+    animation:floatHeart linear infinite;
+    opacity:0.7;
+}
+
+@keyframes floatHeart{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    10%{
+        opacity:0.8;
+    }
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+    <span style="left:5%; animation-duration:8s;">❤️</span>
+    <span style="left:15%; animation-duration:10s;">💖</span>
+    <span style="left:25%; animation-duration:7s;">💕</span>
+    <span style="left:35%; animation-duration:12s;">❤️</span>
+    <span style="left:45%; animation-duration:9s;">💘</span>
+    <span style="left:55%; animation-duration:11s;">💞</span>
+    <span style="left:65%; animation-duration:8s;">❤️</span>
+    <span style="left:75%; animation-duration:13s;">💖</span>
+    <span style="left:85%; animation-duration:9s;">💕</span>
+    <span style="left:95%; animation-duration:10s;">❤️</span>
+</div>
+
+<div class="page active" id="page1">
+
+    <img id="pandaImg"
+    src="happy.png"
+    class="cute-img">
+
+    <h1 id="mainTitle">ARE YOU ACCEPT THE GIFT🥺🤌🎁</h1>
+
+    <button onclick="nextPage(2)">YES❤️</button>
+
+    <button class="no-btn" onclick="cryPanda()">NO🥺</button>
+
+</div>
+
+<div class="page" id="page2">
+    <img src="brdy.png" class="cute-img">
+    <h1>HAPPY BIRTHDAY SIRRJIIII🥺❤️🎂</h1>
+    <p>Dear Special One🫠🤌🏻
+I'm Wishing You A Very Very Very Happiest Birthday To You♥️
+Thank You Soo Much For Coming Into My Life.... And Thank You Too Your Parents For Giving Youu🥺🫶🏻
+I'm Very Happy To Be With You... Yepala Irnottuge Eppuve Yaaar💗🫂😚</p>
+    <p>Undh iregoskarane manthina chatgpt ye anda churu banga Baide Becouse you are my Favorite person Yaar❤️🤌🥺</p>
+    <button onclick="nextPage(3)">Next ➜</button>
+</div>
+
+<div class="page" id="page3">
+    <h1>Ha Etthe Yan Irna Bagge Panpe😁</h1>
+    <img src="hye.png" class="cute-img">
+    <p>Irna bagge panodanda masth undu🫠kopista churu..churu pandh panara apuji masthe😁
+irna kopa da podige yereg unda ijja yenk gotthujji anda yenk anthu podige apundu...daye panda  
+ir kopad daala decision mantharnda avve final aadh deepar pndh gotthu..Budle yeth kopada bagge duru  
+panpuna athe😂yan itthe irna bagge panpe...Ir masth yedde..anda yenk churu ir late thikkiyar aathe 
+mallejji late thikkiyarndala moke yencha undu pndh theripayar...yenna andhaji nama ottug itthna onji 
+5,6 thingolu thojundu andala avet masth moke korthar🥺🫂Thanks yenna life g batthinekk😚❤️Iren yan 
+yepagla kaleyonji..yenk gotthu ireg undh pura ista avandh pandh andala thikkara panda thikkujar athe 
+daala korka panda avek durardh onji yelya...🤗Bokonji dade gotthe ir Masth porlu yenk🫠🥰🤌</p>
+<bold><p>Next onji pic paddhe SORRY permission ijjandhe manthde avu SORRYYYYYYYYYYYYY Nerorchi ave...</p></bold>
+<bold><h3>Kudora PUTTU PARBADA YEDDEPPULU SIRRJIIII🥺❤️</h3></bold>
+    <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<div class="page" id="page4">
+    <h1>Bosss📸</h1>
+    <div class="gallery">
+        <img src="image1.jpg.jpeg">
+        <img src="image2.jpg.jpeg">
+        <img src="image3.jpg.jpeg">
+        <img src="image4.jpg.jpeg">
+        <img src="image5.jpg.jpeg">
+        <img src="image6.jpg.jpeg">
+        <img src="image7.jpg.jpeg">
+    </div>
+    <button onclick="nextPage(5)">Next ➜</button>
+</div>
+
+<div class="page" id="page5">
+    <h1>Ireg undh ista ande?❤️</h1>
+
+    <img src="hm.png" class="cute-img">
+
+    <button onclick="nextPage(6)">AND❤️</button>
+    <button onclick="showOk()">IJJI🥺</button>
+    <p id="msg" style="margin-top:20px;font-size:22px;color:#ff3366;"></p>
+</div>
+
+<div class="page" id="page6">
+   <img  src="cute.GIF">
+    <h1>Ayieeeeee bochuuuu🤗</h1>
+    <div class="big-text">Thankuuu Bossuu❤️</div>
+    <p class="small">Made with love🥺💖</p>
+    <p>Thank you sooo muchh tuinekk unden</p>
+</div>
+
+<script>
+
+function nextPage(page){
+    document.querySelectorAll('.page').forEach(p=>{
+        p.classList.remove('active');
+    });
+    document.getElementById('page'+page).classList.add('active');
+}
+
+function cryPanda(){
+
+    document.getElementById("pandaImg").src =
+    "sad.png";
+
+    document.getElementById("mainTitle").innerHTML =
+    "ACCEPT MANPULEYE🥺";
+
+    document.getElementById("pandaImg").classList.add("cry");
+}
+function showOk(){
+    document.getElementById("msg").innerText = "AVUU🥺🫠";
+}
+
+
+</script>
+
+</body>
+</html>
